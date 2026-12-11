@@ -28,7 +28,7 @@ jobs:
         run: npm ci
 
       - name: Rodar testes do back-end
-        run: npm test -- --watchAll=false
+        run: npm test
 
       - name: Gerar build do back-end
         run: npm run build
